@@ -37,6 +37,7 @@ export default function AppTextField({
           style={[styles.input, style]}
           placeholderTextColor="#999999"
           {...rest}
+            blurOnSubmit={false}
         />
 
         {rightAccessory}

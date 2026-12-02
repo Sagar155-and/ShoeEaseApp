@@ -1,0 +1,20 @@
+{
+  "requiredFieldsTitle": "必須項目",
+  "requiredFieldsMessage": "すべての項目を入力してください。",
+  "emailRequired": "メールアドレスは必須です",
+  "invalidEmailTitle": "無効なメールアドレス",
+  "invalidEmail": "有効なメールアドレスを入力してください",
+  "invalidEmailMessage": "正しいメールアドレスを入力してください。",
+  "passwordRequired": "パスワードは必須です",
+  "weakPasswordTitle": "パスワードが短すぎます",
+  "passwordMinLength": "パスワードは6文字以上で入力してください",
+  "passwordMinLengthMessage": "パスワードは6文字以上である必要があります。",
+  "passwordMismatchTitle": "パスワード不一致",
+  "passwordMismatchMessage": "パスワードが一致しません。",
+  "termsRequiredTitle": "利用規約への同意",
+  "termsRequiredMessage": "利用規約に同意してください。",
+  "validationErrorTitle": "入力エラー",
+  "fullNameMinLength": "氏名は3文字以上で入力してください。",
+  "phoneMinLength": "電話番号は10桁以上で入力してください。",
+  "passwordMin8": "パスワードは8文字以上で入力してください。"
+}

@@ -1,0 +1,20 @@
+{
+  "requiredFieldsTitle": "Required Fields",
+  "requiredFieldsMessage": "Please fill in all the details.",
+  "emailRequired": "Email is required",
+  "invalidEmailTitle": "Invalid Email",
+  "invalidEmail": "Enter a valid email",
+  "invalidEmailMessage": "Please enter a valid email address.",
+  "passwordRequired": "Password is required",
+  "weakPasswordTitle": "Weak Password",
+  "passwordMinLength": "Password must be at least 6 characters",
+  "passwordMinLengthMessage": "Password must be at least 6 characters long.",
+  "passwordMismatchTitle": "Password Mismatch",
+  "passwordMismatchMessage": "Passwords do not match.",
+  "termsRequiredTitle": "Terms Required",
+  "termsRequiredMessage": "Please accept the Terms & Conditions.",
+  "validationErrorTitle": "Validation Error",
+  "fullNameMinLength": "Full name must be at least 3 characters.",
+  "phoneMinLength": "Phone number must be at least 10 digits.",
+  "passwordMin8": "Password must be at least 8 characters long."
+}
